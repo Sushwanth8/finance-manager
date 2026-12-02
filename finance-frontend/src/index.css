@@ -1,0 +1,8 @@
+* { box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+body { margin: 0; background: #f0f2f5; color: #1a1a1a; }
+input, select, button { font-size: 15px; outline: none; }
+input, select { padding: 12px; border: 1px solid #ddd; border-radius: 8px; background: white; }
+input:focus { border-color: #1976d2; box-shadow: 0 0 0 2px #e3f2fd; }
+button { cursor: pointer; transition: 0.2s; }
+button:hover { opacity: 0.85; }
+a { color: #1976d2; text-decoration: none; font-weight: 600; }
